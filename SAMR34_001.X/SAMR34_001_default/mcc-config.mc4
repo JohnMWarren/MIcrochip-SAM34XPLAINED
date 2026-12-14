@@ -1,0 +1,14 @@
+configVersion: 1.0.0
+coreVersion: 5.9.2
+spaHostVersion: 1.3.1
+device: ATSAMR34J18B
+deviceLibrary: {}
+groupModules: []
+modules:
+- cmsis
+- core
+- dfp
+- evsys
+- nvmctrl
+- pm
+generatedFileHashHistoryMap: []
