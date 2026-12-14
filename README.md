@@ -5,7 +5,7 @@ A082892 REV4
 
 Плата https://www.microchip.com/en-us/development-tool/dm320111
 
-<img src="i1.JPG" width="800">
+<img src="i1.jpg" width="800">
 
 Новую плату прошить прошивкой из проекта.
 Проект собирался и компилировался в MPLAB X IDE v6.35
